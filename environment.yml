@@ -1,0 +1,11 @@
+name: mpox-network-pharm
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - networkx>=3.0
+  - pandas>=2.0
+  - matplotlib>=3.7
+  - requests>=2.31
+  - jupyterlab
