@@ -1,0 +1,28 @@
+Create this exact JSON file to serve as the single source of truth for both src/and your notebook:
+
+{
+  "Lead_1": {
+    "mode": "Viral-Host Egress & Cytoskeletal Modulation",
+    "targets": [
+      "RHOA", "CETP", "CENPE", "RIPK1", "ABL1",
+      "ADRA2A", "HTR1A", "ADRA1A", "SRC", "HDAC2",
+      "HDAC8", "HDAC1", "CSF1R", "LIPE", "TACR3"
+    ]
+  },
+  "Lead_2": {
+    "mode": "Innate Immune Priming & Viral Sensing",
+    "targets": [
+      "P2RX7", "HCRTR2", "HCRTR1", "GRM5", "GRM1",
+      "GPR139", "CACNA1B", "TRPM8", "TLR9", "CPT1A",
+      "CPT2", "GSK3B", "KDR", "GSK3A", "CDK2"
+    ]
+  },
+  "Lead_3": {
+    "mode": "Inflammasome & Neuropathic Pain Attenuation",
+    "targets": [
+      "P2RX7", "HCRTR2", "HCRTR1", "CACNA1B", "CPT1A",
+      "PDE2A", "GPR139", "GRM2", "CCR1", "TRPV1",
+      "ELANE", "SCN9A", "TRPM8", "CACNA2D1", "CACNA2D2"
+    ]
+  }
+}
