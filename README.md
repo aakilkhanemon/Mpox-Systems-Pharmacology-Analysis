@@ -6,10 +6,6 @@
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%2B-brightgreen.svg)](https://www.python.org/)
 [![NetworkX](https://img.shields.io/badge/NetworkX-3.0%2B-orange.svg)](https://networkx.org/)
 
-<p align="center">
-  <img src="assets/network_graphical_abstract.png" alt="Tri-Modal Network Pharmacology Graphical Abstract" width="100%">
-</p>
-
 Official implementation of the systems pharmacology and topological interactome framework from:  
 **"System Pharmacology-Driven Tri-Modal Leads Discovery of Anti-Mpox Therapeutics: Integrating Quantum Mechanics, Molecular Dynamics, and Network Topology"**  
 *Mohammed Emon, Noimul Hasan Siddiquee, Kripa Barman, Md. Enamul Haque* (ChemRxiv preprint doi: [10.26434/chemrxiv.15003736/v1](https://doi.org/10.26434/chemrxiv.15003736/v1)).
