@@ -1,9 +1,22 @@
 # Systems Pharmacology and Network Topology Framework for Tri-Modal Mpox Therapeutics
-<a href="https://colab.research.google.com/github/aakilkhanemon/Mpox-Systems-Pharmacology-Analysis/blob/main/notebooks/tri_modal_network_analysis.ipynb" target="_blank">
-[![ChemRxiv](https://img.shields.io/badge/ChemRxiv-10.26434%2Fchemrxiv.15003736%2Fv1-b31b1b.svg)](https://doi.org/10.26434/chemrxiv.15003736/v1)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python: 3.10+](https://img.shields.io/badge/Python-3.10%2B-brightgreen.svg)](https://www.python.org/)
-[![NetworkX](https://img.shields.io/badge/NetworkX-3.0%2B-orange.svg)](https://networkx.org/)
+
+<p align="left">
+  <a href="https://colab.research.google.com/github/aakilkhanemon/Mpox-Systems-Pharmacology-Analysis/blob/main/notebooks/tri_modal_network_analysis.ipynb" target="_blank">
+    <img src="https://img.shields.io/badge/Open%20in%20Notebook-Google%20Colab-0066CC?style=flat&logo=googlecolab&logoColor=white" alt="Open in Notebook">
+  </a>
+  <a href="https://doi.org/10.26434/chemrxiv.15003736/v1" target="_blank">
+    <img src="https://img.shields.io/badge/ChemRxiv-10.26434%2Fchemrxiv.15003736%2Fv1-b31b1b.svg" alt="ChemRxiv">
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT">
+  </a>
+  <a href="https://www.python.org/" target="_blank">
+    <img src="https://img.shields.io/badge/Python-3.10%2B-brightgreen.svg" alt="Python 3.10+">
+  </a>
+  <a href="https://networkx.org/" target="_blank">
+    <img src="https://img.shields.io/badge/NetworkX-3.0%2B-orange.svg" alt="NetworkX 3.0+">
+  </a>
+</p>
 
 <p align="center">
   <img src="assets/network_graphical_abstract.png" alt="Tri-Modal Network Pharmacology Graphical Abstract" width="100%">
@@ -12,7 +25,6 @@
 Official implementation of the systems pharmacology and topological interactome framework from:  
 **"System Pharmacology-Driven Tri-Modal Leads Discovery of Anti-Mpox Therapeutics: Integrating Quantum Mechanics, Molecular Dynamics, and Network Topology"**  
 *Mohammed Emon, Noimul Hasan Siddiquee, Kripa Barman, Md. Enamul Haque* (ChemRxiv preprint doi: [10.26434/chemrxiv.15003736/v1](https://doi.org/10.26434/chemrxiv.15003736/v1)).
-
 ---
 
 ## The Tri-Modal Division of Labor
