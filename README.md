@@ -1,5 +1,5 @@
 # Systems Pharmacology and Network Topology Framework for Tri-Modal Mpox Therapeutics
-
+<a href="https://colab.research.google.com/github/aakilkhanemon/Mpox-Systems-Pharmacology-Analysis/blob/main/notebooks/tri_modal_network_analysis.ipynb" target="_blank">
 [![ChemRxiv](https://img.shields.io/badge/ChemRxiv-10.26434%2Fchemrxiv.15003736%2Fv1-b31b1b.svg)](https://doi.org/10.26434/chemrxiv.15003736/v1)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%2B-brightgreen.svg)](https://www.python.org/)
